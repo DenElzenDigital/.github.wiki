@@ -1,4 +1,4 @@
-# General Information
+## General Information
 
 This directory is focused on different strategies and protocols. This is a living document—each protocol should be regularly improved based on customer and developer feedback.
 
