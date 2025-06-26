@@ -5,13 +5,16 @@ This directory is focused on different strategies and protocols. This is a livin
 # Strategies & protocols
 ## Hosting
 
-For hosting NextJS applications, we will use Vercel. This choice was made with the following considerations:
-- Vercel maintains NextJS and often provides solutions within the infrastructure instead of the framework itself.
-- Vercel's pricing is very generous, when used for smaller companies its easy to stay within the free or pro tier.
-- Vercel has domain management
-- Cheap and easy database management
 
-When building other applications such as a Discord bot in C#, we will use Microsoft Azure. It has generous pricing, is easy to set up and offers great flexibility. Hosting pricing can be forwarded to the customer ofcourse. More about this in the [Pricing strategy](#Pricing).
+For hosting NextJS applications, we will use **Vercel**. This choice was made with the following considerations:
+- Vercel maintains NextJS and often provides solutions within the infrastructure instead of the framework itself.
+- Vercel's pricing is very generous; for smaller companies, it's easy to stay within the free or pro tier.
+- Vercel offers domain management.
+- Cheap and easy database management.
+
+For other applications, such as a Discord bot in C#, we will use **Microsoft Azure**:
+- Azure has generous pricing, is easy to set up, and offers great flexibility.
+- Hosting pricing can be forwarded to the customer if needed (see Pricing Strategy for more details).
 
 ## Contact
 Before we can start a project, its important to have certain uncertancies cleared out with the customer.
