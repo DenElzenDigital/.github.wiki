@@ -5,6 +5,7 @@ This directory is focused on different strategies and protocols. This is a livin
 # Strategies & protocols
 ## Hosting
 
+The client should be able to host the aplication on its own. If thats the case we will make a deployment strategy document. If not we will charge the client for hosting using our strategies as listed below. The pricing is dependant on the application. If the application seems to stay in a free tier we will not charge the client.
 
 For hosting NextJS applications, we will use **Vercel**. This choice was made with the following considerations:
 - Vercel maintains NextJS and often provides solutions within the infrastructure instead of the framework itself.
