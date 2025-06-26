@@ -1,4 +1,3 @@
-# Strategies
 This directory is focussed on different strategies and protocols such as:
 - Hosting strategy
 - Customer Contact strategy
@@ -6,3 +5,15 @@ This directory is focussed on different strategies and protocols such as:
 - Pricing strategy
 - Maintainance strategy
 - Branding strategy
+
+# Hosting
+
+# Contact
+
+# Product
+
+# Pricing
+
+# Maintainance
+
+# Branding
