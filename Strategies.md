@@ -2,7 +2,7 @@
 
 This directory is focused on different strategies and protocols. This is a living document—each protocol should be regularly improved based on customer and developer feedback.
 
-# Strategies & Protecols
+# Strategies & Protocols
 ## Hosting
 _Describe your approach to hosting solutions, preferred providers, security, and scalability considerations._
 
